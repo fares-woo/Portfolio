@@ -1,4 +1,5 @@
 const index = document.getElementById("index");
+const projectImage = new URL("assets/project.png", document.currentScript.src);
 
 index.innerHTML = `
     <div class="grid"></div>
@@ -33,7 +34,7 @@ projects.forEach((project) => {
 
     const image = document.createElement("img");
     image.className = "image";
-    image.src = "gallery/background/project.jpg";
+    image.src = projectImage;
     image.alt = `${project.title} project preview`;
     image.loading = "lazy";
 
@@ -58,7 +59,7 @@ projects.forEach((project) => {
 
     const link = document.createElement("a");
     link.className = "view";
-    link.href = "projectDetails.html";
+    link.href = "src/pages/projectDetails/projectDetails.html";
     link.textContent = "View Project";
     link.target = "_blank";
     link.rel = "noopener noreferrer";

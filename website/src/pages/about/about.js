@@ -7,7 +7,7 @@ about.innerHTML = `
         <p>When I work on a project, I focus on understanding the problem first, keeping the code clear, and improving the result through testing and feedback. I'm continuing to develop my skills in front-end development and computer science, and I use each new project as a chance to learn something useful.</p>
         <p>My goal is to create useful, accessible websites while learning something new with every project I build. Outside of coding, I enjoy exploring new ideas and finding inspiration in the world around me.</p>
         <p>I believe patience and curiosity are important parts of learning, and I bring both to every new challenge.</p>
-        <a href="cv.html" target="_blank" rel="noopener noreferrer">Download CV</a>
+        <a href="../../../public/cv.html" target="_blank" rel="noopener noreferrer">View CV</a>
     </article>
     <section class="skills">
         <h2>Skills</h2>
@@ -38,14 +38,14 @@ const skills = [
     "fa-solid fa-code"
 ];
 
-const skillsList = document.querySelector(".list");
+const skillsList = about.querySelector(".list");
 
 for (const skill of skills) {
-    const skillElement = document.createElement("li");
-    const iconElement = document.createElement("i");
+    const li = document.createElement("li");
+    const i = document.createElement("i");
 
-    iconElement.className = skill;
-    iconElement.setAttribute("aria-hidden", "true");
-    skillElement.append(iconElement);
-    skillsList.appendChild(skillElement);
+    i.className = skill;
+    i.setAttribute("aria-hidden", "true");
+    li.append(i);
+    skillsList.appendChild(li);
 };
