@@ -64,3 +64,36 @@
 .view:hover {
     color: var(--hover-text);
 }
+.view .fa-arrow-right {
+    margin-left: 8px;
+}
+
+@media (max-width: 900px) {
+    .grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 560px) {
+    #projects {
+        margin-top: 96px;
+        padding: 0 16px;
+    }
+
+    .grid {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 16px;
+    }
+
+    .image {
+        height: 220px;
+    }
+
+    .content {
+        padding: 20px;
+    }
+
+    .description {
+        min-height: 0;
+    }
+}

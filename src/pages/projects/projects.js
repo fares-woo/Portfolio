@@ -1,5 +1,4 @@
 const projectsContainer = document.getElementById("projects");
-const projectImage = new URL("../../assets/project.png", document.currentScript.src);
 
 projectsContainer.innerHTML = `
     <section class="projects">
@@ -9,70 +8,13 @@ projectsContainer.innerHTML = `
 
 const grid = projectsContainer.querySelector(".grid");
 
-const projects = [
-    {
-        id: 1,
-        title: "Project Title",
-        description: "This is a brief description of the project, highlighting its main features and purpose.",
-        technologies: ["HTML", "CSS", "JavaScript"],
-    },
-    {
-        id: 2,
-        title: "Project Title",
-        description: "This is a brief description of the project, highlighting its main features and purpose.",
-        technologies: ["HTML", "CSS", "JavaScript"],
-    },
-    {
-        id: 3,
-        title: "Project Title",
-        description: "This is a brief description of the project, highlighting its main features and purpose.",
-        technologies: ["HTML", "CSS", "JavaScript"],
-    },
-    {
-        id: 4,
-        title: "Project Title",
-        description: "This is a brief description of the project, highlighting its main features and purpose.",
-        technologies: ["HTML", "CSS", "JavaScript"],
-    },
-    {
-        id: 5,
-        title: "Project Title",
-        description: "This is a brief description of the project, highlighting its main features and purpose.",
-        technologies: ["HTML", "CSS", "JavaScript"],
-    },
-    {
-        id: 6,
-        title: "Project Title",
-        description: "This is a brief description of the project, highlighting its main features and purpose.",
-        technologies: ["HTML", "CSS", "JavaScript"],
-    },
-    {
-        id: 7,
-        title: "Project Title",
-        description: "This is a brief description of the project, highlighting its main features and purpose.",
-        technologies: ["HTML", "CSS", "JavaScript"],
-    },
-    {
-        id: 8,
-        title: "Project Title",
-        description: "This is a brief description of the project, highlighting its main features and purpose.",
-        technologies: ["HTML", "CSS", "JavaScript"],
-    },
-    {
-        id: 9,
-        title: "Project Title",
-        description: "This is a brief description of the project, highlighting its main features and purpose.",
-        technologies: ["HTML", "CSS", "JavaScript"],
-    }
-];
-
-projects.forEach((project) => {
+window.portfolioProjects.forEach((project) => {
     const article = document.createElement("article");
     article.className = "card";
 
     const image = document.createElement("img");
     image.className = "image";
-    image.src = projectImage;
+    image.src = project.image;
     image.alt = `${project.title} project preview`;
     image.loading = "lazy";
 
@@ -97,10 +39,17 @@ projects.forEach((project) => {
 
     const link = document.createElement("a");
     link.className = "view";
-    link.href = "../projectDetails/projectDetails.html";
+    const detailsUrl = new URL("../projectDetails/projectDetails.html", document.currentScript.src);
+    detailsUrl.searchParams.set("id", project.id);
+    link.href = detailsUrl;
     link.textContent = "View Project";
     link.target = "_blank";
     link.rel = "noopener noreferrer";
+
+    const arrowIcon = document.createElement("i");
+    arrowIcon.className = "fa-solid fa-arrow-right";
+    arrowIcon.setAttribute("aria-hidden", "true");
+    link.appendChild(arrowIcon);
 
     content.append(title, description, technologies, link);
     article.append(image, content);

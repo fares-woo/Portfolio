@@ -1,40 +1,18 @@
 const index = document.getElementById("index");
-const projectImage = new URL("assets/project.png", document.currentScript.src);
 
 index.innerHTML = `
     <div class="grid"></div>
 `;
 
-const grid = document.querySelector(".grid");
+const grid = index.querySelector(".grid");
 
-const projects = [
-    {
-        id: 1,
-        title: "Project Title",
-        description: "This is a brief description of the project, highlighting its main features and purpose.",
-        technologies: ["HTML", "CSS", "JavaScript"],
-    },
-    {
-        id: 2,
-        title: "Project Title",
-        description: "This is a brief description of the project, highlighting its main features and purpose.",
-        technologies: ["HTML", "CSS", "JavaScript"],
-    },
-    {
-        id: 3,
-        title: "Project Title",
-        description: "This is a brief description of the project, highlighting its main features and purpose.",
-        technologies: ["HTML", "CSS", "JavaScript"],
-    }
-];
-
-projects.forEach((project) => {
+window.portfolioProjects.slice(0, 3).forEach((project) => {
     const article = document.createElement("article");
     article.className = "card";
 
     const image = document.createElement("img");
     image.className = "image";
-    image.src = projectImage;
+    image.src = project.image;
     image.alt = `${project.title} project preview`;
     image.loading = "lazy";
 
@@ -59,10 +37,17 @@ projects.forEach((project) => {
 
     const link = document.createElement("a");
     link.className = "view";
-    link.href = "src/pages/projectDetails/projectDetails.html";
+    const detailsUrl = new URL("pages/projectDetails/projectDetails.html", document.currentScript.src);
+    detailsUrl.searchParams.set("id", project.id);
+    link.href = detailsUrl;
     link.textContent = "View Project";
     link.target = "_blank";
     link.rel = "noopener noreferrer";
+
+    const arrowIcon = document.createElement("i");
+    arrowIcon.className = "fa-solid fa-arrow-right";
+    arrowIcon.setAttribute("aria-hidden", "true");
+    link.appendChild(arrowIcon);
 
     content.append(title, description, technologies, link);
     article.append(image, content);

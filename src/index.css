@@ -1,21 +1,25 @@
 main section:first-child {
-    height: 100vh;
+    min-height: 100vh;
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: center;
+    padding: 70px 28px 32px;
 }
 main section:first-child h1 {
     color: var(--secondary-color);
-    font-size: 48px;
+    font-size: clamp(32px, 6vw, 48px);
     margin-bottom: 8px;
     text-transform: uppercase;
+    text-align: center;
 }
 main section:first-child p {
     color: var(--tertiary-color);
     font-size: 14px;
     max-width: 600px;
+    width: 100%;
     text-align: center;
+    line-height: 1.6;
 }
 
 #index {
@@ -83,4 +87,54 @@ main section:first-child p {
 }
 .view:hover {
     color: var(--hover-text);
+}
+.view .fa-arrow-right {
+    margin-left: 8px;
+}
+
+@media (max-width: 768px) {
+    main section:first-child {
+        min-height: 100vh;
+        min-height: 100svh;
+    }
+
+    .grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .image {
+        height: 200px;
+    }
+
+    .content {
+        padding: 20px;
+    }
+}
+
+@media (max-width: 560px) {
+    main section:first-child {
+        padding-right: 20px;
+        padding-left: 20px;
+    }
+
+    main section:first-child h1 {
+        font-size: clamp(28px, 9vw, 40px);
+    }
+
+    #index {
+        padding: 0 16px;
+    }
+
+    .grid {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 16px;
+    }
+
+    .image {
+        height: 220px;
+    }
+
+    .description {
+        min-height: 0;
+    }
 }

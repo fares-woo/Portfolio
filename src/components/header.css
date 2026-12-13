@@ -37,3 +37,22 @@ li a:hover {
 .active {
     color: var(--hover-text);
 }
+
+@media (max-width: 560px) {
+    #header {
+        padding: 0 12px;
+    }
+
+    #header .img {
+        width: 40px;
+        height: 40px;
+    }
+
+    #navList {
+        gap: clamp(8px, 3vw, 14px);
+    }
+
+    li a {
+        font-size: 12px;
+    }
+}
