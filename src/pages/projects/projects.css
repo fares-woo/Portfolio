@@ -1,6 +1,6 @@
 #projects {
-    margin: 125px 0 48px;
-    padding: 0 28px;
+    margin: 128px 0 48px;
+    padding: 0 24px;
 }
 .grid {
     display: grid;
@@ -9,13 +9,13 @@
 }
 .card {
     overflow: hidden;
-    border: 1px solid #292929;
-    background-color: var(--primary-background);
+    border: 1px solid var(--border-color-dark);
+    background-color: var(--primary-background-color-dark);
     transition: all 0.3s ease;
 }
 .card:hover {
     transform: translateY(-5px);
-    border-color: var(--secondary-hover-border);
+    border-color: var(--hover-background-dark);
 }
 .image {
     display: block;
@@ -28,13 +28,13 @@
     padding: 24px;
 }
 .title {
-    color: var(--secondary-color);
+    color: var(--primary-text-dark);
     margin-bottom: 8px;
     font-size: 18px;
     text-transform: uppercase;
 }
 .description {
-    color: var(--tertiary-color);
+    color: var(--secondary-text-dark);
     min-height: 56px;
     font-size: 14px;
 }
@@ -42,18 +42,18 @@
     display: flex;
     flex-wrap: wrap;
     gap: 8px;
-    margin-top: 20px;
+    margin-top: 24px;
 }
 .technology li {
-    color: var(--secondary-color);
+    color: var(--primary-text-dark);
     padding: 6px 10px;
-    border: 1px solid #343434;
+    border: 1px solid var(--border-color-dark);
     border-radius: 999px;
     font-size: 11px;
     list-style: none;
 }
 .view {
-    color: var(--tertiary-color);
+    color: var(--secondary-text-dark);
     display: inline-block;
     margin-top: 24px;
     text-decoration: none;
@@ -62,7 +62,7 @@
     transition: all 0.3s ease;
 }
 .view:hover {
-    color: var(--hover-text);
+    color: var(--accent-dark);
 }
 .view .fa-arrow-right {
     margin-left: 8px;
@@ -79,20 +79,16 @@
         margin-top: 96px;
         padding: 0 16px;
     }
-
     .grid {
         grid-template-columns: minmax(0, 1fr);
         gap: 16px;
     }
-
     .image {
         height: 220px;
     }
-
     .content {
         padding: 20px;
     }
-
     .description {
         min-height: 0;
     }

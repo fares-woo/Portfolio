@@ -54,9 +54,9 @@ contact.innerHTML = `
 `;
 
 const socialLinks = [
-    { name: "GitHub", url: "https://github.com/", icon: "fa-github" },
-    { name: "Instagram", url: "https://www.instagram.com/", icon: "fa-instagram" },
-    { name: "TikTok", url: "https://www.tiktok.com/", icon: "fa-tiktok" },
+    { url: "https://github.com/", icon: "fa-github" },
+    { url: "https://www.instagram.com/", icon: "fa-instagram" },
+    { url: "https://www.tiktok.com/", icon: "fa-tiktok" },
 ];
 
 const socialLinksList = contact.querySelector(".socialLinks");

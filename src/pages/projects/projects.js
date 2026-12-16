@@ -46,11 +46,6 @@ window.portfolioProjects.forEach((project) => {
     link.target = "_blank";
     link.rel = "noopener noreferrer";
 
-    const arrowIcon = document.createElement("i");
-    arrowIcon.className = "fa-solid fa-arrow-right";
-    arrowIcon.setAttribute("aria-hidden", "true");
-    link.appendChild(arrowIcon);
-
     content.append(title, description, technologies, link);
     article.append(image, content);
     grid.appendChild(article);

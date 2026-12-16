@@ -1,13 +1,12 @@
 h1 {
     color: var(--secondary-color);
     width: 100%;
-    min-height: 100vh;
-    min-height: 100svh;
+    height: 100vh;
     display: flex;
     justify-content: center;
     align-items: center;
     padding: 24px;
-    font-size: clamp(28px, 8vw, 40px);
+    font-size: 40px;
     text-transform: uppercase;
     text-align: center;
 }
