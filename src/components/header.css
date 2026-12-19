@@ -1,23 +1,28 @@
 #header {
     color: inherit;
-    background: var(--transparent);
-    width: 100%;
+    background: var(--background-header);
+    width: calc(100% - 32px);
     height: 70px;
+    margin: 16px 16px 0 16px;
     padding: 0 16px;
     display: flex;
     justify-content: space-between;
     align-items: center;
+    border: 1px solid var(--border-secondary);
+    border-radius: 25px;
     position: fixed;
     top: 0;
     z-index: 1000;
     transition: all 0.3s ease;
 }
 #header.scrolled {
-    color: var(--primary-text-dark);
-    background-color: var(--primary-background-color-dark);
+    color: var(--color-primary);
+    background: var(--background-header);
 }
 
 #navList {
+    padding: 16px;
+    border-radius: 25px;
     display: flex;
     gap: 16px;
 }
@@ -25,21 +30,22 @@ li {
     list-style: none;
 }
 li a {
-    color: var(--primary-text-dark);
+    color: var(--color-primary);
     font-size: 14px;
     font-weight: 600;
     text-decoration: none;
     transition: all 0.3s ease;
 }
-li a:hover {
-    color: var(--secondary-text-dark);
-}
+li a:hover,
 .active {
-    color: var(--secondary-text-dark);
+    color: var(--color-hover);
 }
 
 @media (max-width: 560px) {
     #header {
+        width: calc(100% - 24px);
+        height: 64px;
+        margin: 12px 12px 0;
         padding: 0 12px;
     }
     #header .img {
@@ -48,6 +54,7 @@ li a:hover {
     }
     #navList {
         gap: 8px;
+        padding: 8px;
     }
     li a {
         font-size: 12px;

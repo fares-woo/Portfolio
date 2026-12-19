@@ -1,71 +1,71 @@
 #contact {
     width: 100%;
     height: 100vh;
-    padding: 120px 24px 48px;
+    padding: 136px 16px 48px;
     display: flex;
     align-items: center;
     justify-content: space-between;
     gap: 80px;
 }
 #contact .contact h2 {
-    color: var(--primary-text-dark);
-    margin-bottom: 24px;
+    color: var(--color-primary);
+    margin-bottom: 16px;
     font-size: 32px;
     text-transform: uppercase;
 }
 #contact .contact form {
     display: flex;
     flex-direction: column;
-    gap: 24px;
+    gap: 16px;
 }
 #contact .name {
     display: flex;
-    gap: 24px;
+    gap: 16px;
 }
 #contact input,
 #contact textarea {
-    color: var(--primary-text-dark);
+    color: var(--color-tertiary);
     background: var(--transparent);
     width: 100%;
     padding: 16px 8px;
     font-size: 14px;
     border: none;
-    border-bottom: 1px solid var(--border-color-dark);
+    border-bottom: 1px solid var(--border-primary);
 }
 #contact input::placeholder,
 #contact textarea::placeholder {
-    color: var(--placeholder-color-dark);
+    color: var(--color-tertiary);
 }
 #contact input:focus,
 #contact textarea:focus {
     outline: none;
-    border-color: var(--primary-text-dark);
+    border-color: var(--border-tertiary);
 }
 #contact textarea {
     min-height: 180px;
 }
 #contact .contact button {
-    color: var(--primary-color-dark);
-    background: var(--secondary-background-color-dark);
+    color: var(--color-secondary);
+    background: var(--background-secondary);
     padding: 16px 24px;
     align-self: flex-start;
     font-size: 14px;
     font-weight: 600;
-    border: 1px solid var(--border-color-dark);
+    border: 1px solid var(--border-tertiary);
     cursor: pointer;
     transition: all 0.3s ease;
 }
 #contact .contact button:hover {
-    color: var(--secondary-text-dark);
-    background-color: var(--primary-background-color-dark);
-    border-color: var(--border-color-dark);
+    color: var(--color-primary);
+    background-color: var(--transparent);
+    border-color: var(--border-primary);
 }
 #contact .social {
     flex: 0 0 325px;
-    color: var(--primary-text-dark);
+    color: var(--color-primary);
 }
 #contact .social p {
-    color: var(--secondary-text-dark);
+    color: var(--color-tertiary);
     max-width: 300px;
     margin: 0 0 100px;
     font-size: 14px;
@@ -73,23 +73,19 @@
 #contact .methods {
     display: flex;
     flex-direction: column;
-    gap: 24px;
 }
-#contact .methods a {
-    color: var(--secondary-text-dark);
+#contact .methods p {
+    color: var(--color-tertiary);
+    margin: 8px;
     display: flex;
     align-items: center;
     gap: 12px;
     font-size: 14px;
     text-decoration: none;
-    transition: color 0.3s ease;
-}
-#contact .methods a:hover {
-    color: var(--primary-text-dark);
 }
 #contact .methods i {
     width: 16px;
-    color: var(--primary-text-dark);
+    color: var(--color-tertiary);
     text-align: center;
 }
 #contact .social h3 {
@@ -101,24 +97,27 @@
     gap: 12px;
 }
 #contact .socialLinks a {
-    color: var(--primary-text-dark);
+    color: var(--color-primary);
     width: 42px;
     height: 42px;
     display: flex;
     align-items: center;
     justify-content: center;
-    border: 1px solid var(--border-color-dark);
+    border: 1px solid var(--border-primary);
     border-radius: 50%;
     text-decoration: none;
     transition: all 0.3s ease;
 }
 #contact .socialLinks a:hover {
-    color: var(--primary-color-dark);
-    background: var(--secondary-background-color-dark);
+    color: var(--color-secondary);
+    background: var(--background-secondary);
+    border-color: var(--border-tertiary);
 }
 
 @media (max-width: 800px) {
     #contact {
+        height: auto;
+        min-height: 100vh;
         flex-direction: column;
         align-items: stretch;
         justify-content: center;
@@ -137,7 +136,7 @@
 
 @media (max-width: 560px) {
     #contact {
-        padding: 96px 20px 36px;
+        padding: 96px 16px 32px;
         gap: 40px;
     }
     #contact .contact h2 {
@@ -151,8 +150,5 @@
     }
     #contact textarea {
         min-height: 140px;
-    }
-    #contact .methods a {
-        overflow-wrap: anywhere;
     }
 }

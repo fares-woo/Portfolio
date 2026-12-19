@@ -39,14 +39,14 @@ contact.innerHTML = `
     <section class="social" aria-label="Contact details and social media">
         <p>Have a project in mind or want to collaborate? Get in touch or connect with me on social media.</p>
         <div class="methods">
-            <a href="mailto:youremail@example.com">
+            <p>
                 <i class="fa-solid fa-envelope" aria-hidden="true"></i>
                 <span>youremail@example.com</span>
-            </a>
-            <a href="tel:+1234567890">
+            </p>
+            <p>
                 <i class="fa-solid fa-phone" aria-hidden="true"></i>
                 <span>+1 234 567 890</span>
-            </a>
+            </p>
         </div>
         <h3>Follow me</h3>
         <ul class="socialLinks" aria-label="Social media links"></ul>

@@ -15,13 +15,13 @@
     justify-content: flex-start;
 }
 .about h1 {
-    color: var(--primary-text-dark);
+    color: var(--color-primary);
     margin-bottom: 24px;
     font-size: 40px;
     text-transform: uppercase;
 }
 .about p {
-    color: var(--secondary-text-dark);
+    color: var(--color-tertiary);
     max-width: 500px;
     margin-bottom: 16px;
     font-size: 14px;
@@ -29,28 +29,28 @@
     text-align: left;
 }
 .about a {
-    color: var(--primary-color-dark);
-    background: var(--secondary-background-color-dark);
+    color: var(--color-secondary);
+    background: var(--background-secondary);
     padding: 16px 24px;
     position: absolute;
-    bottom: 48px;
+    bottom: 40px;
     left: 28px;
     font-size: 14px;
     font-weight: 600;
-    border: 1px solid var(--border-color-dark);
+    border: 1px solid var(--border-tertiary);
     text-decoration: none;
     text-transform: uppercase;
     cursor: pointer;
     transition: all 0.3s ease;
 }
 .about a:hover {
-    color: var(--secondary-text-dark);
-    background-color: var(--primary-background-color-dark);
-    border-color: var(--border-color-dark);
+    color: var(--color-primary);
+    background-color: var(--transparent);
+    border-color: var(--border-primary);
 }
 
 .skills h2 {
-    color: var(--primary-text-dark);
+    color: var(--color-primary);
     margin-bottom: 24px;
     display: flex;
     align-items: center;
@@ -64,7 +64,7 @@
     gap: 8px;
 }
 .skills li {
-    color: var(--primary-text-dark);
+    color: var(--color-primary);
     display: flex;
     align-items: center;
     justify-content: center;
@@ -72,7 +72,7 @@
     border: none;
 }
 .skills li i {
-    color: var(--primary-text-dark);
+    color: var(--color-primary);
     width: 16px;
     font-size: 24px;
     text-align: center;
@@ -80,6 +80,8 @@
 
 @media (max-width: 800px) {
     #about {
+        height: auto;
+        min-height: 100vh;
         flex-direction: column;
         align-items: stretch;
         justify-content: center;
@@ -94,7 +96,11 @@
 
 @media (max-width: 560px) {
     #about {
-        padding: 400px 24px 32px;
+        padding: 96px 16px 32px;
+        gap: 32px;
+    }
+    .about h1 {
+        font-size: 32px;
     }
     .skills ul {
         grid-template-columns: repeat(4, minmax(0, 1fr));

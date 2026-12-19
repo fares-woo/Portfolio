@@ -70,6 +70,8 @@
 
 @media (max-width: 700px) {
     #projectDetails {
+        height: auto;
+        min-height: 100vh;
         padding: 100px 20px 48px;
     }
     .project-heading {
@@ -85,5 +87,20 @@
     .project-overview,
     .project-stack {
         margin-top: 28px;
+    }
+}
+
+@media (max-width: 560px) {
+    #projectDetails {
+        padding: 96px 16px 32px;
+    }
+    .project-heading {
+        gap: 24px;
+    }
+    .project-title {
+        font-size: 28px;
+    }
+    .project-image {
+        min-height: 180px;
     }
 }
